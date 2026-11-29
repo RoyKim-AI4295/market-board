@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-11-29 02:23",
- "errors": [],
+ "updated_at": "2026-11-29 11:22",
+ "errors": [
+  "중대재해처벌법: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A4%91%EB%8C%80%EC%9E%AC%ED%95%B4%EC%B2%98%EB%B2%8C%EB%B2%95%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "노란봉투법 (노조법 2·3조): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EB%85%B8%EB%9E%80%EB%B4%89%ED%88%AC%EB%B2%95%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "양도세 · 장기보유특별공제 개편: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9E%A5%EA%B8%B0%EB%B3%B4%EC%9C%A0%ED%8A%B9%EB%B3%84%EA%B3%B5%EC%A0%9C%20%ED%95%9C%EB%8F%84%2010%EC%96%B5%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "연준 · 미국 금리: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%97%B0%EC%A4%80%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "미국 물가 · 고용: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EB%AF%B8%EA%B5%AD%20%EC%86%8C%EB%B9%84%EC%9E%90%EB%AC%BC%EA%B0%80%EC%A7%80%EC%88%98%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "가상자산: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EC%8B%9C%EC%84%B8%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "트럼프: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EA%B4%80%EC%84%B8%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "국제유가: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "전쟁 · 국제 분쟁: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%84%EC%9F%81%20%ED%9C%B4%EC%A0%84%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko"
+ ],
  "topics": [
   {
    "id": "sapa",
