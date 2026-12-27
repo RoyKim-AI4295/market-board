@@ -1,6 +1,9 @@
 {
- "updated_at": "2026-12-27 09:57",
- "errors": [],
+ "updated_at": "2026-12-27 13:31",
+ "errors": [
+  "중대재해처벌법: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A4%91%EB%8C%80%EC%9E%AC%ED%95%B4%EC%B2%98%EB%B2%8C%EB%B2%95%20%EA%B0%9C%EC%A0%95%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "양도세 · 장기보유특별공제 개편: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9E%A5%ED%8A%B9%EA%B3%B5%EC%A0%9C%20%EA%B0%9C%ED%8E%B8%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko"
+ ],
  "topics": [
   {
    "id": "sapa",
@@ -127,6 +130,15 @@
      "tags": []
     },
     {
+     "title": "[결산] 노란봉투법 타결률 3.6%·성과급 이원화 판결, 2026 노동·노사 7대 이슈",
+     "source": "아웃소싱타임스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vOFdrVzJYeWVRcXBJR3o4bE1DcVdoUGlFWWRnelpueTdNblZ3Zl85Z0tQV0gzdmpsUmM2WGVQOU14c2F3OXBmcUdaWE1NTUpnSnJVcmN2azlJMXZrbmw5NElmQVh4X0R5dkdEZVNCeGdIUQ?oc=5",
+     "published": "2026-12-24 17:00",
+     "tags": [
+      "판결"
+     ]
+    },
+    {
      "title": "개정 노조법 시행 7개월…원·하청 교섭 '무엇을 어디까지' 쟁점으로",
      "source": ":: 위즈경제 ::",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkYXFRaFhxSG9FUWRtcTJaTllsNlRCYmlaVzZUOXk4ak9qc01LQVBuMTlrYmpRX1ZEUWRmMFRkLWJ2QkVObU1mY3g3c1AtSFVCMm43cw?oc=5",
@@ -174,7 +186,7 @@
     {
      "title": "‘공공기관 지방 이전’ 파업 번질까…인력배치 구체화되면 교섭 대상",
      "source": "경향신문",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nNmRkR3paMEVTdXhCTmFsa2YyemNuWEVuZDlEMUJodlFxcjU2dlJ5LTVYTXhncHp3UjhFOFl6bHEwUTNZSGNSWFVZM1UyNWRxbkdYWGxoNnhOMnhYS2hZ0gFfQVVfeXFMT2c2ZGRHelowRVN1eEJOYWxrZjJ6Y25YRW5kOUQxQmh2UXFyNTZ2UnktNVhNeGdwendSOEU4WXpscTBRM1lIY1JYVVkzVTI1ZHFuR1hYbGg2eE4yeFhLaFk?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UNlAwVGhnU1dyUmp6VWN6dENSVE9jT3g1VXNPd25PUDVLOXR3YmZUdGVJc1FTcDZGWEg2X0ZjVnRqWk8tYXNtOFJfOTAySG5VU01oNTVVenljZ9IBX0FVX3lxTE9nNmRkR3paMEVTdXhCTmFsa2YyemNuWEVuZDlEMUJodlFxcjU2dlJ5LTVYTXhncHp3UjhFOFl6bHEwUTNZSGNSWFVZM1UyNWRxbkdYWGxoNnhOMnhYS2hZ?oc=5",
      "published": "2026-12-23 14:51",
      "tags": []
     },
@@ -184,15 +196,6 @@
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RRldWdzJOT0JCV2ZTZ0F5YmpValFuZ2Zlak14aDNCQXpBMWh6cEplUWg4UnU0bkpPSEhBT0hjc2dUcUE5YXNN?oc=5",
      "published": "2026-12-23 06:20",
      "tags": []
-    },
-    {
-     "title": "[결산] 노란봉투법 타결률 3.6%·성과급 이원화 판결, 2026 노동·노사 7대 이슈",
-     "source": "아웃소싱타임스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vOFdrVzJYeWVRcXBJR3o4bE1DcVdoUGlFWWRnelpueTdNblZ3Zl85Z0tQV0gzdmpsUmM2WGVQOU14c2F3OXBmcUdaWE1NTUpnSnJVcmN2azlJMXZrbmw5NElmQVh4X0R5dkdEZVNCeGdIUQ?oc=5",
-     "published": "2026-12-23 06:00",
-     "tags": [
-      "판결"
-     ]
     },
     {
      "title": "안석태 차기 민주노총 경남본부장 “원청교섭 안착 역할 할 것”",
@@ -327,6 +330,27 @@
    ],
    "items": [
     {
+     "title": "2027년에도 긴축 무게…기준금리 얼마나 오를까",
+     "source": "비즈워치",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41LXlldnBVaTBKczA3ekVzcFd4S3l0MXRRbTBDZGhPVERBMl9BbkROdGtUSkVKMHVuYWMtdzVyVVpjclhjWUQxbGZFN3E3VVhidldvMENJUHI3Vm44MC1uRkVyUGFNTUwtX09B?oc=5",
+     "published": "2026-12-27 12:00",
+     "tags": []
+    },
+    {
+     "title": "산타랠리 물 건너갔나…美금리·연말 수급에 달렸다",
+     "source": "마켓인",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlbXg4a2dsMmFrRkhXRzByeVNlcjBtRXgyR0V0S2VvRnhMbWVXbjZnam93Uzg4aERPUjgtQ0FpVGFORS1QbzNFTGM1QzU4N3Q4b3U3QjF1c3ZjdmNpZ1QxWUhkVVhsbEdMSEw0OFZHNTBDdE0?oc=5",
+     "published": "2026-12-27 11:43",
+     "tags": []
+    },
+    {
+     "title": "뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목",
+     "source": "M이코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xaVpMZDZVQlU3NF95aENkT3VuNlRqT3dHT3p0SlV6T092YU04YWg5WWhUYjYzaHp0blJ3LVFFLW9sTnAwbjU2cEp3TXNVZ0lwWWw1TERwd3VadmRQUVNjYUFHUFN4S1U?oc=5",
+     "published": "2026-12-27 11:10",
+     "tags": []
+    },
+    {
      "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대…FOMC 의사록이 시험대",
      "source": "코인리더스",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TWnAtVTNhd2t2czZucGVudHJ0aUM3NGJkZURZOUZGSzE0dVNkVHV3QUF4RjdubF82US1oM2dSejlOcFBrUDQtU093?oc=5",
@@ -343,7 +367,7 @@
     {
      "title": "뉴욕증시, 산타 랠리 안착 시험대…FOMC 의사록·AI 칩 법안 주목",
      "source": "공감신문",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rc0xZWVl5WDY1TmdpQTlZVi1jM3F1UVc5TE9DejNQWE92SGJSSnluVzlkdVBQSXczelkyNW9WakZwbndwT204eHpSV3N6cFZ2WUd0bk9JTHhJV0pFRkJ4d3lVV1cyOFU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXdjhhQlpPeW93aE02NEtLNGJzazQzSUt6TEQ1UjFwZUpCdkd5TXUzZUtSVUpLa3JCeDhpQ3J0LWhyMEQwc25nbjVxTDFVdnc3bEwwXzl3ZGNkQThhWVVEcDlxTlVQa042?oc=5",
      "published": "2026-12-27 08:07",
      "tags": [
       "법 개정"
@@ -387,31 +411,10 @@
      "tags": []
     },
     {
-     "title": "연준의 2027 투표권 순환, 비둘기파 성향 정책으로 기울 수 있어",
-     "source": "Cryptopolitan",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XbkUwbjg0WmlVOHlyeUxFYnNqNTZWMEdMRHFtbjFIWUs0ZndUQUtpTHV1d0FRSHJ1Q01VbDNFZVYxTzVWbGRnT19MUXpKVlhCVlpCbkVPYTRiNWlPTUZZRjhzaXhLTEZvVGp4ejNad09NRWt0ZV84?oc=5",
-     "published": "2026-12-26 23:55",
-     "tags": []
-    },
-    {
-     "title": "[친절한 경제] 내년 말 미국 금리, 지금보다 낮게 본 투자은행은 10곳 중 1곳",
-     "source": "https://www.standingout.kr/",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VOXRzZFFyZTBMOW5UT2dRSjJKUjJCMEl1a0R3SXhaUUpJWkVkWFNpQ2ZGdXpjTG16VllSZGpTZWw4Nk1xS2c3cTJRNXI5VFp4akxqdVhfb21udFlXMTU0QXRaejg4M0xuWUFv?oc=5",
-     "published": "2026-12-26 17:18",
-     "tags": []
-    },
-    {
-     "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리경로 가늠",
-     "source": "블로터",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NFVPQ3FBYTE1a1NPN3BOYkNhd0wtNWFPNktEd1VlTl9FMzMyYmU2QXFkeDNKRE5qMk1Bcl9LQ3BnVHRYS2JuQ1RQVFJGODNselNhQ3czSUZNRjdwbUl5bkxrdmVoRlZ10gFsQVVfeXFMTWUzUXUtblRFdl9tVnFuVWNmWmJNWWc4MVNnUmFza0UyUElpZTYtTk5oYWlxcDJnZmFQTTktX3VFaUZJVGs0T3Y4cTNUVHhrOWV1NW91Z2VDWm9GdFcyM0xRcldQYlJ1VWgteXBT?oc=5",
-     "published": "2026-12-26 13:00",
-     "tags": []
-    },
-    {
-     "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변수로",
-     "source": "헤럴드경제",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OEFBLUVKUktQN2VZTjhoQ3lpczJFajZlVFhScGJXZlZtVVFnM3daM1hjcVNQU3JucVktLWNBaDBjMEJnaXVFZVllNjhNQ1VfMDJZN3Rn?oc=5",
-     "published": "2026-12-26 11:50",
+     "title": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다",
+     "source": "포커스온경제",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zYVRabEVnVlRaQWxuVy1FN05Sa05zN0gzVWRXbjFHWFVRSUpzMC13QktOSDd2Q3NIeElHXzBHZllEbTV0MlNhWUJUNkJLQzliNE82cFozZXkyOVdxMG5yMw?oc=5",
+     "published": "2026-12-27 05:09",
      "tags": []
     }
    ]
@@ -426,10 +429,24 @@
    ],
    "items": [
     {
-     "title": "日 도쿄 근원물가 3.1% 상승…18개월 만에 최고치·추가 금리 인상 가능성↑",
-     "source": "블루밍비트",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zV1hvZDBfNVdjbDJoejdSU3JheDVCbEtjZDRXMVBRemdFbnJnYm5LM0FFU0dtOTlialFQOUpySUhzYXBxbFl5OGhSRE5vaHNC?oc=5",
-     "published": "2026-12-26 05:23",
+     "title": "미국 4월 CPI 전망: 연준, 2026년까지 금리 인하 포기할까?",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOS1JR2FsQUJpUTQ5dmE4ZC10RFRNVFBZZHZ0VlQ3SUotNERCWGN6VnJNVE1HWHNabWtjcE5IN2xHSWUyNkJDTUswMGdQUDRmbnNqZVNsSUxhMjZMMW9hbnFPRjctN1BxQmdGQUJmN1JXeF8wOFlaWTl3b0ZjUXBuZGlzMW9xNEVKN2hPS0VxLXY5ckhnV3NhemlRREIwWUlkdld4Z0ZmLVhnckVhVWkyOE1kd1Q3b3B3RF9WbGgtUHFZRmVTM3R1Q1MxN1YtcW5hYVFfWFg0d05DWUdST0E?oc=5",
+     "published": "2026-12-27 07:30",
+     "tags": []
+    },
+    {
+     "title": "모로코 소비자물가지수, 2026년 7월 1.0% 하락…식품 가격 내려 - 뉴스 및 통계",
+     "source": "IndexBox",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3RuWER2TTI4MnlxQlJoN0lsaThjYzFjTHF5U01PY18wcGw5YUJwc2c3SU93UGxzYzBrX2dfVFBCdWdiaFBXVGx4dGJhalZ5ZVBrUXMyRUhUUXBxMkVaSFV6YlpreVAtazdmMl9RdUtBcU1pSlVaZzJXcjQxUko2ek9sTDZhTjVMVUNz?oc=5",
+     "published": "2026-12-27 07:12",
+     "tags": []
+    },
+    {
+     "title": "주간 전망: 연준 금리 결정 이어 11월 CPI, 브로드컴 실적, 마이크론 자사주 매입, 스페이스X 락업 주목",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3Z3V04xMEhDWi0yX0JHMHl4SDdNdGFBV2poVnlfR2ZZU1Z5Z3d2bnVCQzlsUHFPcTQ1eE1oVU15eC1TekVtMGQ2a1daR1Rrc3lIM1pPVi1BeE1Mb0Fxd0V3NGtIbXd4dFZsM2ttcERTUDc2azVaZ2ZkNXpsYlZNS1VseDNvU0VHYUd4ajhOWmhQbi1PSzhGSlk4VUJDbE1PS1A5LVBfMHRwVHlBYlZSaE1KakZGWEx0a25Mb1A4ZjBMTFZucUxmcW9nQzZQclNyd19PaEZsRDZvUFZJeDdWWDlvTHEyM0VkMWdN?oc=5",
+     "published": "2026-12-26 14:28",
      "tags": []
     },
     {
@@ -489,24 +506,10 @@
      "tags": []
     },
     {
-     "title": "미국 11월 근원물가 3.4% 상승…3년 만에 최고",
-     "source": "AMEET MEDIA",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvOUtKclU4Y0FBZVJhZFFaMXhSQVVlLXNKb1MyTFU0VDE2N1ktbGVNUU1CU0xrcHRIUWxUUUtQa0VTazZwN180Zm13QXM3R20ybEdOSUFxN2pwM29YUlY4TVBWQ0wwM1dSQ2FXYVpHMzNEbkFSN2tR?oc=5",
-     "published": "2026-12-24 04:16",
-     "tags": []
-    },
-    {
      "title": "美 11월 PCE 물가 3.8% 올라…시장 전망치 상회",
      "source": "재경일보",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aOUR4cVVxUGR0cTRwUnc3MWZrNEVrZ21sYk1FTmhvMzZub1JVYVpEcHo5dlh4YUpmR3ZQTWZMREppWElXZnZJd0owbw?oc=5",
      "published": "2026-12-23 23:21",
-     "tags": []
-    },
-    {
-     "title": "1.0662 가시권: EUR/USD, 미국 물가 지표 주시 속 21개월 만의 최저치 근접",
-     "source": "www.tmgm.com",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWWJINVRrdVY2OU1JMVBobEZsdklLSWc0bmpZdUo0eGFMWURVVUJkc19RM3d1LVlaQll1SlVqUFd5bzRndnJuV0JncC1jRXdmNl9NZ3h3YmRCRUpZUnBETGxQSDR4a0FLR1BIYUtudW9qMFEwQS1ZNUVjcU5pQXZwa3FMQkpEQjdMRHE4QTNEbERYNkZSU1BrUm5MSy1LTVZZeG9tRzZOcjBzLVVOQlkzNTRUMUk0aFJGTkozZDVkUXhRUlcwWko2UVN4RmRiZE5OVnFRLTh3?oc=5",
-     "published": "2026-12-23 21:53",
      "tags": []
     }
    ]
@@ -521,6 +524,41 @@
     "리플 XRP"
    ],
    "items": [
+    {
+     "title": "이더리움 1월 26일 가동 목표…‘겟스’만으론 부족",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1OVTRaYlg1Skl4UmI3ektEMW9xRlNLMTdoUnB5WDFJY3B4cVRnRmx2ZDhCVDllaXFEak53clpveHVoNlR6SHctWHdn?oc=5",
+     "published": "2026-12-27 13:17",
+     "tags": []
+    },
+    {
+     "title": "빅타임(BIGTIME) 46.28% 급등, 거래대금 554억원 2위…주요 코인은 보합",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3dG83dHdKaHpDOHUwaWF5Y0JoMEE1ell4RkdJTGxLdVg0QnpRdlpKNWVPUzlPdW1DcjhiRU1QOG5zVF95UVltWGlB?oc=5",
+     "published": "2026-12-27 13:01",
+     "tags": []
+    },
+    {
+     "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,127달러, 이더리움 1,574달러",
+     "source": "토큰포스트",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NbXdaRmlkdnJzQkt2OVhpQWZYaE5UUXdNMDdLZjlhalNObWlzS240Mk1GdjF3Q1RfSzB5RFlKMDAyMzNKcVpzeUY1emJoT0Q3cWtHTGFiZmXSAV5BVV95cUxNZUI2TGhfYl9YVFVxMEJ4WHNlRkNmS3JQQ202N2NFc2RkRXRxaXZvY0h3WnV2RjBrRENka3VVSGR0cXZYYWdDMXM0Z1ByTVNxN0Y3UFlXd0l1ajFNU293?oc=5",
+     "published": "2026-12-27 12:02",
+     "tags": []
+    },
+    {
+     "title": "제도권 진출 속도내는 리플…엑스알피는 신고가 대비 80% 급락",
+     "source": "블루밍비트",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUc3kyTmltMXVRQ1lFUnJmQnUzNE1QVmJ1T3BXaEVucnluYlUyQXRtQjBBYS1aR2R1dExGMFNLOEZlM3V3S0g2b2IwbUNpMDEt?oc=5",
+     "published": "2026-12-27 11:16",
+     "tags": []
+    },
+    {
+     "title": "이더리움 희소성 신화 무너지나…공급량 사상 최고치 경신",
+     "source": "코인리더스",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fdDhDcnBVU2dQSXA1NGRrU1dhZXlCaTRpSWFsY2Mtd1ZtWlFubVNIWUVvclhNRWtJcUplM1BvbnhnUTlBamgxOXZ3?oc=5",
+     "published": "2026-12-27 10:53",
+     "tags": []
+    },
     {
      "title": "[시세] 이더리움(ETH) 연휴 거래 46% 줄었다…1,552달러 지킬까",
      "source": "코인리더스",
@@ -550,59 +588,24 @@
      "tags": []
     },
     {
+     "title": "리플, XRP 레저 양자내성 전환 앞당긴다…2027년 3월 표결 목표",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5ZE5sTnl3M1VyeHVqTWl2VmdJejA5dVNQOE84djBiaHM5SVpIQm5ZSzdrdU1aNWJVSlAteWhfRlo4ZmV0UlFoUl9ZRGM1czlYMUl6YkNWWVNxdk9SeFEtT01qZl9GOFE?oc=5",
+     "published": "2026-12-27 08:58",
+     "tags": []
+    },
+    {
+     "title": "XRP 가격 전망: 2030년까지 10달러에 도달할 수 있을까?",
+     "source": "TradingKey",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVklYSlVoUWtDbksySzlBNGl6aU0tLXRhLTFKZ01yM19pX01uLVo2dHpBOXBjQkl6anR2bjdfd2xMOFNTS05HdFQ2T3NqSnRBOVNIN0FEMnZHZDFfZlZ6czJsQk9fcUhkSVQwclE5OXdxZ3dVTURSQTFWUWZiTDVwc0dEYjYyTVZXR0lUZVROTVJSaVRUMmx1eVEyZGg2WThyX1ZYV0lqZzJsdzNEanRrZXdTUm4?oc=5",
+     "published": "2026-12-27 08:30",
+     "tags": []
+    },
+    {
      "title": "XRP 308억 개 소각안…검증인 80% 넘어야 현실로",
      "source": "코인리더스",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Pa3BVRlFnVVZUTEYzdzNWbkdtcDhFam15UGdmWGoxVXJyOGxJN3A5WXNta2drUjNucmNWSGhCLXk1VEYzUmlxSUhR?oc=5",
      "published": "2026-12-27 08:16",
-     "tags": []
-    },
-    {
-     "title": "[비트코인·리플 시세] 거래대금 22.5% 감소…무브먼트 30% 급등",
-     "source": "톱스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zQURGVlQxUl80Um13ZU1xTGp5UG9LMko5bWJ3Wi1ESHlrQ21aNllheXozNjEtT29uTGNQY2R4LWJWSkJkZlBCZFF4MDF3cXpaMC1WTEpFNlUxSXkwOUJfdmNkczBGb200bENUczViOVpHZw?oc=5",
-     "published": "2026-12-27 07:10",
-     "tags": []
-    },
-    {
-     "title": "리플은 은행 됐지만 XRP는 79% 폭락…엇갈린 운명",
-     "source": "블록미디어",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42cDA3VGsyaGNGLUpxQjdRVHJEdkg2NkYxcS1lZW5PNXVNdzZMb3dpMlRtTmNueUpja2UzTU1ONEYzb3A1MU41UGVQaExyLVhxOExQSjcwaEE?oc=5",
-     "published": "2026-12-27 06:10",
-     "tags": []
-    },
-    {
-     "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,428달러, 이더리움 1,579달러",
-     "source": "토큰포스트",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QMFdNZE9jZVVEbGR6czNXNVR1SWlYeFZuVDBNWkpEa2ptUFlhSkhWNDRRVldVTTcweGN6Z1R0NDJ6T3lJOXg4a0FKU1NNcnl0LTlyQUJKZjLSAV5BVV95cUxPLTdRQUh5bzNUT2NJdmJMZGNPR1JxMHBnMzh5cWlnQ2hOYVNKVWhheU9iWDNKbWRUQXY4Z2dZbFI4TUUzQWZfaDhRUS1rTWZyRjlXZ3dTMzJpaEFfajlB?oc=5",
-     "published": "2026-12-27 05:02",
-     "tags": []
-    },
-    {
-     "title": "[BTC 뉴스] 비트코인 산타 랠리 명성 떠받친 두 해의 급등…코인데스크 분석",
-     "source": "CoinDesk",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVh3OEo4ZHlaWlJJV0FBZ002czZPX1pCME1hclFQUmZnRlJfNFNjRE50OVkzcXNoeTJ5c0xuVEZyZDN1bDZubmE2V0dtdjZfY2hXVl83WlVrVkMxbGdnWkh6b2g3SExUOGtaVU1SbWdfc1NTd2tIcDM1SVpzTk5oWXZBQVdqblotdU1uYzRLbzY4TUczX2UtMHpaMnItd1NQbDN3M0p2dThzX2NNSXBZcl9Ic2pQeklMLWFXRw?oc=5",
-     "published": "2026-12-27 02:30",
-     "tags": []
-    },
-    {
-     "title": "리플, 최종 인가…XRP 사상 최고가보다 78.9% 낮아",
-     "source": "토큰포스트",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxNzMtcHJ0NUdzOHNmazNoNTItTUtfcGhtWjhCUmRCWWtYQ0Y1VHdxOFF6S1ZDeE5Nd0x0ZUJFUkg1Zm5HeEVwWWhuZGJkQ2hIME9seGZ30gFbQVVfeXFMTlNuZGRRcmJjQ0xPSlQ2aUk1QUlvS3lIYlNTWVlqUVE0c1pDZHIxRmFSOEZfYXY1bExFYWxGQmFjQ19BNXlWR0ZwRWF1bTJGZDBhaGhWQnEzWFNsaw?oc=5",
-     "published": "2026-12-27 02:29",
-     "tags": []
-    },
-    {
-     "title": "[가상화폐 시황] 비트코인 6665만원 석 달 새 42% 하락·61개 종목 중 60개 내렸다",
-     "source": "뉴스클레임",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RbWVRM2RFZGNGa29jNWNFaUx3UFhLTnBESVJEaHRlM3V2NWhYWllZQTQ2VDZjN3VGUlE4d2wtMy0xdXVuaHY4Vjd6NjlCaTFnUDhJTExYN2g5UG80WHNWZTVLYlQ3WG9KTjdSckFQcUfSAXRBVV95cUxOUTN5S3g1RmgzY29RRzdjQmw5ekdmNjJkT2VsdWJ4VzRveDN6NnBZRFBOV0NpOWdFdXZpLVE0VWp5MldDa2YwSWl2TXhvUWdkaFNncG5VRHl0U2VHYVV5MHpFcDVqbVRmRl9wakkwT0RfNEhmYg?oc=5",
-     "published": "2026-12-27 00:31",
-     "tags": []
-    },
-    {
-     "title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹",
-     "source": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
-     "published": "2026-12-27 00:14",
      "tags": []
     }
    ]
@@ -616,6 +619,20 @@
     "트럼프 행정부"
    ],
    "items": [
+    {
+     "title": "美의회, 트럼프 쿠바 침공 가능성에 반발 확산...\"당면한 안보 위협 아냐\"",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oeER3cmwxZWk3ZHViU3dkazdUc0ltU1c5OWtEbG5xY2RIQW05bEg2RW1LVkdlTjRsZjRRbTNYblkyVEc5MGZMM2lfRVl3cVVpaC1jdUsyR2NmcEJ1?oc=5",
+     "published": "2026-12-27 11:54",
+     "tags": []
+    },
+    {
+     "title": "트럼프, 쿠바 공격 저울질...쿠바 대통령 “결코 항복하지 않을 것”",
+     "source": "M이코노미뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IZGo0ekdDMy1NWTA4NDA5WTBnc0V2Y213NVR3SUU1OVhycmZpeldKXzRXYVFFbHgyblE2WGRoUzAwSzVWSnNOdU9tSjJCNkVsNGhMSXpKMVdFbGxfdVB2ZXVvNkVhZm8?oc=5",
+     "published": "2026-12-27 11:06",
+     "tags": []
+    },
     {
      "title": "1월 美 관세 향방 갈림길…트럼프, 한국 대미 무역흑자 재차 압박",
      "source": "파이낸셜뉴스",
@@ -636,15 +653,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02R2YteTdSMmo0dFk4LWxDQ1JTeWMzaHBtaFVTMndMWkRoZ1RRTVgwUk5IdjJrTU8xM3BfN3F1VlY4VU5fWUhNOUwxOGQ4RGNyT0d1SW1pX0pIRThZWWh2d0RuSljSAWhBVV95cUxOU21PU0JYMWpmMjYtRHlwcTF4bDNhRVJPNTRsUWtpWlQzTEVvWGZZSnRHRndDbUgwNnFTNUc3RVR1djNLTjNzNm5LMlJ1cHI2S0JNVnRHUWVzUWRNM0Q0YXhqRFpjTkpmTA?oc=5",
      "published": "2026-12-26 21:39",
      "tags": []
-    },
-    {
-     "title": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화",
-     "source": "JTBC",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43VFFMb2NmazZNQ05ETElCNTg4T3UwSDVJWU83MTJpdkZGR2pTek9qcjNzSDVIR3hxVXJNUTAwUGxwNkFRbEFBaFJyeVVITDVMcXc?oc=5",
-     "published": "2026-12-26 12:21",
-     "tags": [
-      "법 개정"
-     ]
     },
     {
      "title": "트럼프 일가에 5억달러 베팅했던 '중동 큰손'…돌연 손 뗐다",
@@ -694,13 +702,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wa01VY3J1enUwaGhYckxYUEc2UzlqN0V1VXFzWHVJaFB4cHJOMHRiVWxPdjF0bGZXMGhsNlUyZDNwaWVWcTZZOVc1emJ3S1UyQmlrOA?oc=5",
      "published": "2026-12-25 17:48",
      "tags": []
-    },
-    {
-     "title": "군사행동 카드 만지작거린 트럼프…정전·식량난 겪는 쿠바",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mckRRYmdlTFg4cWxPRGM2ZlBXRy14eW1xUnQzV2h3WkVKUjIzSkdoRDBYTkM1UGtqWm9FREUzU0lCaG96bnVDOUN2OC1hWE5ndkxJb1NJcEtEQQ?oc=5",
-     "published": "2026-12-25 17:45",
-     "tags": []
     }
    ]
   },
@@ -745,7 +746,7 @@
     {
      "title": "석유 최고가격 2주 더 동결…국제유가 안정에 단계적 해제 검토",
      "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XQS1Jbnh0NVZLYlNpT1doTDZvVjk4bWJaNzBsbnd4N1hqVWwzbmYzOVplOFlMNG82ODNtSnE4cTgwaDFXVHRTUzRXajdiUHBLdFRQWWppOGtsSDJYcFFBaUFWelc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUeFFpVVVoZ0NzVVBTS3hSQUo2U1N0bjRsaWFObHI5dzJFakRKWlk1bVhuVk40SzNzUHN1WXJzdklIZnh4bVo1MUFPajAyWnZVMXZhazNUanZwTlFmcjR0TFl3?oc=5",
      "published": "2026-12-25 16:50",
      "tags": []
     },
@@ -810,6 +811,20 @@
     "우크라이나 전쟁"
    ],
    "items": [
+    {
+     "title": "푸틴 전쟁 희생, 가난한 변방에 집중…1000명당 사망 벌목촌 24명, 모스크바 1명 미만",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1helpqX212dTF3em0wbUEzWlVZZVhzcDU3aUxhMlpYS21MLXZtUlRhcVlLVnVqSjJyRVJuWHNESDRselhJdWpRNlVyTW0tdnVINEw5RE1QNEdzMkZMeVJVLVhjWnlncmJ5Zlh4eHln?oc=5",
+     "published": "2026-12-27 12:18",
+     "tags": []
+    },
+    {
+     "title": "러, 성탄절 휴전 종료 1시간 만에 키이우 공습…11명 부상",
+     "source": "한겨레",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSjBBTUZySHVWTTRkeE5aTk92THNnTFVMNDJLdDJfUmowWUZ1dTZ0amJXaW1nODJEcUtaYjFyVGhaTjdUTTM2TWRXcDNSTWJ1TnlFeXU2MnZNYW84SEdVVzNDd1RBeHZGMW1XRTNjd01CUGpJR3VBM2hCQVk2a2Q5S05B?oc=5",
+     "published": "2026-12-27 12:09",
+     "tags": []
+    },
     {
      "title": "러, 성탄 휴전 끝나자마자 우크라 공격…\"북한산 미사일 사용\"",
      "source": "SBS 뉴스",
@@ -878,20 +893,6 @@
      "source": "문화일보",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tQnhjQW12QUQtTGhPUlZhQjFKeVltWURuWkF3Vl9fSHdWRmNfZ3hVMnAwdjI4LWtQN1VZSFV6YUhLZUh6cEQ2SkpqWVpiUXJf?oc=5",
      "published": "2026-12-26 11:50",
-     "tags": []
-    },
-    {
-     "title": "우크라 전쟁에 사냥꾼 투입 후 러시아서 곰 습격 급증‥푸틴 \"조치 중\"",
-     "source": "MBC 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwMnVoZGMxUjF5c19ScG9OY2syZzZWakx3TkxqNFJLb0pseWVzYnZ6V0hqbktYTjNGdGszVnVHNWdhdFZUc2tRSkFQb0VxeVZkRkNTU3ZBUU9DMDNfUW01R0p2ZU9NbzhkRXFoaXh6WHMxMnl1c3fSAXZBVV95cUxPb1luSFVZLVhBM3IxaHpEYUR1NEhONzVzM25IVEtzbkFjOS1GT283SDRFUHVlR0xNSVlJQVFvXzdzMWdCUGhvd2FUQ1hKOFItVXh4Rkw1UU1vUDVVRnBYRGhRV3pPQUpTN1hNV2VzTWFfdmlCWmp3?oc=5",
-     "published": "2026-12-26 11:41",
-     "tags": []
-    },
-    {
-     "title": "러, 성탄 휴전 종료 1시간 만에 키이우 미사일 공격",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KMmtyTUo4ZEVzVVdYYzg3cF9UMWpfQnlGYTJ6Mks2UDdzZDZpbjRDZHJmTW0zOW9Qb2ZiblE3cG1BLUx0aF8yX1Y1a2VGSDdEWElRdmxaNTk4eXRybjBRd9IBYEFVX3lxTE9KMmtyTUo4ZEVzVVdYYzg3cF9UMWpfQnlGYTJ6Mks2UDdzZDZpbjRDZHJmTW0zOW9Qb2ZiblE3cG1BLUx0aF8yX1Y1a2VGSDdEWElRdmxaNTk4eXRybjBRdw?oc=5",
-     "published": "2026-12-26 11:29",
      "tags": []
     }
    ]
