@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-29 12:47",
- "errors": [],
+ "updated_at": "2026-12-29 15:02",
+ "errors": [
+  "중대재해처벌법: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A4%91%EB%8C%80%EC%9E%AC%ED%95%B4%EC%B2%98%EB%B2%8C%EB%B2%95%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "양도세 · 장기보유특별공제 개편: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9E%A5%ED%8A%B9%EA%B3%B5%EC%A0%9C%20%EA%B0%9C%ED%8E%B8%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "연준 · 미국 금리: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=FOMC%20%EA%B8%88%EB%A6%AC%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "미국 물가 · 고용: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%AF%B8%EA%B5%AD%20%EC%86%8C%EB%B9%84%EC%9E%90%EB%AC%BC%EA%B0%80%EC%A7%80%EC%88%98%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "가상자산: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%A6%AC%ED%94%8C%20XRP%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "국제유가: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=WTI%20%EC%9C%A0%EA%B0%80%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko"
+ ],
  "topics": [
   {
    "id": "sapa",
@@ -611,17 +618,24 @@
    ],
    "items": [
     {
-     "title": "BYD 스텔라 리 “미국 완성차 업체, 글로벌 경쟁력 없다”···트럼프 관세 정책 정면 비판",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNcUFBbEc0YnpoLUY5WjRINTNMQ2RlR3VZTFd5c05VVXVvRmFVTDlxdHB6dzVLTkpDc2IyZXgzdEJaZklBSWdONjZ4WFJFUzVtdkhkWmFzNDBwMWdhSVBSNHJPWVBhZ2dZTUlUWTVuSUFBR05aa1BsWUh6Y2dnR3IwTWtSMHU1Unk5bkFGczZhQVpFRFF6MVI1NVJsSy1WWjF5MV85N3E0bmRHclZiMUhkel9tUUpyZDR2Tkd4Z0hid2hCcS02eGNHSU54bWFnS3A4OHJic3l4dVFuUEZ4R0RHcklsTXBLMDJEQzlqVlZtSzN4aHBSY1dwYThQZ1lGRXNmX2EyLUh6eWVMcGI0d0E1dUhlRHJoNkhxS2M5bTJ4ZEpXSDhQU213V2xXeGpMdk5FNlQwOUQ4VlJiRDVGQVV6MDg3TnFoS0pwRGhfNU13?oc=5",
-     "published": "2026-12-29 12:15",
+     "title": "시진핑 따라가는 트럼프…41개 기업에 정부 지분투자",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUVUNUR2ZjFtcFQ2S2NEd2VUR0tES0IyYXA0VTIxSl9XblpCSmI3dVZpNUllTzBIV3JpMkp4RXRSOHU3bFYxalBXakxIQkVUSm1zb0txeXVPdWpRSzlBaHk3VHppZEVxTTNHSElrTFN0dnZRNDN6Q3hHTm1BYVBZXzFDUkVpb1B1?oc=5",
+     "published": "2026-12-29 13:02",
      "tags": []
     },
     {
-     "title": "[美 쿠바 공격] 트럼프 '돈로주의' 과속질주…베네수와 달리 명분·실익 미지수",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucUZua1FuMGdGRUZjTHUxVk82V1g4V3dzNllHX1ZsVGJ5YXZjUFBXZ3VqaGtsNTg2Rk9BSm41Q2NHQVA5SGNUQjJXeVhqSVJVeGpVV1B4ZXBkeTjSAWBBVV95cUxNU3RGaUEzT0FHT25ldVg4R2FjWWVuVkotSkFTRlRaV2FCUXp1WDBqbFhiNUJMZXBLR3c5MzRfdTdsUmRwYlRKVUxRb001YWljdFRwWkVURXVrRkRCTE42V2M?oc=5",
-     "published": "2026-12-29 11:18",
+     "title": "BYD 스텔라 리 “미국 완성차 업체, 글로벌 경쟁력 없다”···트럼프 관세 정책 정면 비판",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNcUFBbEc0YnpoLUY5WjRINTNMQ2RlR3VZTFd5c05VVXVvRmFVTDlxdHB6dzVLTkpDc2IyZXgzdEJaZklBSWdONjZ4WFJFUzVtdkhkWmFzNDBwMWdhSVBSNHJPWVBhZ2dZTUlUWTVuSUFBR05aa1BsWUh6Y2dnR3IwTWtSMHU1Unk5bkFGczZhQVpFRFF6MVI1NVJsSy1WWjF5MV85N3E0bmRHclZiMUhkel9tUUpyZDR2Tkd4Z0hid2hCcS02eGNHSU54bWFnS3A4OHJic3l4dVFuUEZ4R0RHcklsTXBLMDJEQzlqVlZtSzN4aHBSY1dwYThQZ1lGRXNmX2EyLUh6eWVMcGI0d0E1dUhlRHJoNkhxS2M5bTJ4ZEpXSDhQU213V2xXeGpMdk5FNlQwOUQ4VlJiRDVGQVV6MDg3TnFoS0pwRGhfNU13?oc=5",
+     "published": "2026-12-29 11:59",
+     "tags": []
+    },
+    {
+     "title": "트럼프, 쿠바 군사시설 공습…유엔 안보리 긴급회의에 국제사회 긴장 고조",
+     "source": "뉴스워커",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15cklBM29oeVdiWmRVSUVXUHNJNUhsR1ZkbVJWTExDOFdRTVV6dkZkTXFhNHZUZGlBU1NKWThrLU0wVzVrejFuTXdhY0dTUm5SbldCZWNsaHNBSGFITk1VNG1UTjZoVHhNV0dLZ2N5eDDSAXRBVV95cUxOb19UakdJdGZGd1JLSFRMYWxlZFVhd3lMZ1ZtLUFnM01BM09LTVdqVXRPM0NnRW1rNWFfZ3FYaXNRRzZmaDN1MGRBdmxvODdhaFEtNFNyQ2hOS21oM0V3UkZSYkpmUEpUam1jcTF5TDNWWk5tdg?oc=5",
+     "published": "2026-12-29 11:25",
      "tags": []
     },
     {
@@ -629,13 +643,6 @@
      "source": "데일리중앙",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RV1dtaVZVd3VPMEhKYnBxZWtYVGZwSzBRSThOOTNEUS1Fd3FXV2Z4YW4xdTVGMTRYLUNIdTlqdVl0UzdXMzBFYURKVmYwQXVWd1FjUUhuVS1vTnBMNUtxSElEYWxXNjcwa2gyRg?oc=5",
      "published": "2026-12-29 11:10",
-     "tags": []
-    },
-    {
-     "title": "미국은 왜 쿠바를 공격했나… 70년 악연과 트럼프의 '먼로주의'",
-     "source": "한국일보",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BMFlsY1BQdmo4RGNYY0ZKVWhEMW5JOFV5VkNieEhESzJQb2RMTTJ4MkVXTDg0c3VqQ2ZHcUJQNVIzQVd5REZvWGxYWUNqak5nWVBZTmRGWHZHRHMzbV9pWW1kX0FlUTlxSjF0RVJB0gFzQVVfeXFMTXFFdk1QWVN0TjI1M0p0VS1YRUIzYmt6c0JCWmkzeXdkekZQQVdXLVFJX3RWUkJTRmVxRG92MEdzUThYMlJOVllOWDVxRTRacGUtdkw3SzcxYURlV2s4cU81SE5mVHVSekIzWFd5SC04SjJWTQ?oc=5",
-     "published": "2026-12-29 10:41",
      "tags": []
     },
     {
@@ -653,10 +660,10 @@
      "tags": []
     },
     {
-     "title": "트럼프 쿠바 공격 '명분·실익' 논란…\"베네수엘라와 다르다\"",
-     "source": "티제이비",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KdGtvd3RFeUs0aVBoOUQ5cFVxYzVoWnF2d2lZMExVTDlGbk5OdUdjcWxBN1ROTGRNMTFZOFlDYklMeUZKUTVhVTlFTUY2Z2ZMSGN5cTY1MmpqWVQw?oc=5",
-     "published": "2026-12-29 08:23",
+     "title": "트럼프가 쿠바 공습 명분으로 내세운 드론은 '150달러짜리 취미용\"",
+     "source": "시애틀N",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zTnN1ZmdxdUpOS2oxNzVPYnhzcTJTajhlZGZxZUNpX0h1Q0R1a3otazlGX0FHUUo1ZGdFZldXUkoxOHJ3dmVWaXAwUQ?oc=5",
+     "published": "2026-12-29 08:56",
      "tags": []
     },
     {
@@ -667,24 +674,17 @@
      "tags": []
     },
     {
-     "title": "지금, 대체 왜?…美의 쿠바 전격 공습 이유 ‘트럼프 레임덕 돌파구’ 분석",
-     "source": "문화일보",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45Z3RnX29sUl92WFB4aWtjMkNhdlZYMWZJX21RV2JBUlltdm5SOVl2ajNrZ2g0SmZaQ0VheXdJNHJ1dnBCZlpYM283bmREUmJl?oc=5",
-     "published": "2026-12-29 08:01",
+     "title": "美민주당, 쿠바 공습 반발…트럼프 전쟁권한 제한 추진",
+     "source": "이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmVDQ2M5YW9LNjJDblYyY1F3NHhRWUN3NnBvdFlwN2hZY2s4WVZZb3lpMFgydWhTcnNPZFVQWnNjSVN2a21SeUVxb1YtS245ZmhRb2xEMF9Qelh5UWpONW5yWjZ5UHlMZ25XSGtacFNNNmdXLWdGSDZmR0hhRjEyOA?oc=5",
+     "published": "2026-12-29 07:53",
      "tags": []
     },
     {
-     "title": "베네수엘라 이어 쿠바까지⋯도마 오른 트럼프의 '돈로주의'",
-     "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MSDljV0t1bG5ScnpFMkdGMXNFb0g2am9DZWJkU0ptbDNiLWVCRmZhVW54eWN1VGtKd1VJX1c3Rk9mRUlOVXBEVC1sOA?oc=5",
-     "published": "2026-12-29 07:31",
-     "tags": []
-    },
-    {
-     "title": "트럼프 쿠바 공습에 미 의회 반발…공화당서도 '의회 승인' 요구",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yeUJKZDgtYk9lZWZzb3BxRVpfQy1EU0dUMjQzZWJnMDJOODZqUTdpSVlqRmNwS1hBSGtyWnZsMlo3U1k5SHlnZkZsMktiUFhsNDlCaHQ1RS1lblpO?oc=5",
-     "published": "2026-12-29 06:59",
+     "title": "[월드 프리즘] “이란전 실패 덮으려 쿠바 폭격”…트럼프, 루비오 ‘정권교체 숙원’ 손 들어줬나",
+     "source": "뉴시안",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JeXFjUGZla1VDNmVmQ3RFclJLQUNMdHpBZnhuZGxvZUUxODJ5YVl0NG1VNWZ4SGliejNHX2ZpVjFOYXZ5RkpWN21xZHVhQWRlNmdiT0JBMW03Qy1wY1VIX3NHTjJiREpVbDlfWg?oc=5",
+     "published": "2026-12-29 07:00",
      "tags": []
     },
     {
@@ -692,6 +692,13 @@
      "source": "연합뉴스 한민족센터",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wTEdkYTRLX0t3TEVBaEV5S01kX0RKeWpQNVZNVDBzNWxiaDY5YXJyT21kSm1tX0NXc3loUzY5UlBSbTRhUUFISVhpRFNCWUNXNF8tZVdNSU4zdG0zdzU1RU8yYjQwXy1NS0Fla2tFS1YtUVNK?oc=5",
      "published": "2026-12-29 05:38",
+     "tags": []
+    },
+    {
+     "title": "트럼프 견제 나선 美의회⋯韓 통상ㆍ안보 셈법 복잡 [美 민주당 의회 시대 개막 ②]",
+     "source": "이투데이",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wMnhZYVhLWDlDenYxSnZ0TTByMjUtZzgxaW5kRkRHVGN3SHd5WHFUdy1OTGpUU0RERF9Ec3U1SGlYTDBBcWZ6c2c0ZnlCdmQ2SklPQg?oc=5",
+     "published": "2026-12-29 05:00",
      "tags": []
     }
    ]
@@ -803,6 +810,41 @@
    ],
    "items": [
     {
+     "title": "우크라 “러, 48시간 내 미사일 70발·드론 수백대 총공세 준비”",
+     "source": "OBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KbVdSTkRqOXYycFdvdWpud25hd0gydmtWY1dPLV9xbU83czdPNk45SmIzU3c1QUpEQjBwTEQ5b2cwaVN3Ynl0OEtnYkN6dzhJZFZsUThwSEQ2MlVnWkZlaEtfcW9nQURaekE?oc=5",
+     "published": "2026-12-29 14:48",
+     "tags": []
+    },
+    {
+     "title": "러·우크라, 30~31일 전쟁포로 각 700명씩 추가 교환",
+     "source": "뉴스1",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxZmhpTHdmVi1SODZsblpGYjZ6THRmOWRtMU5pOGxLWkxfZV9weV9BV3I2S0VZRFU5NmdPXzBTY1RMNEZ4d0ZLaE9tOUl0TXRMWWdZ?oc=5",
+     "published": "2026-12-29 14:37",
+     "tags": []
+    },
+    {
+     "title": "중동전쟁으로 중요해진 ‘자원공급망’…자원공급망 전반으로 민관합동 위기 대응체계 강화",
+     "source": "부산일보",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vTmNyeDJLRElkbERQZ0Jja21Nejdha2hUS3Y2bnktZkpRMU95R3V1YzBfbS0tc0VudEdwak0yZHd3d1BYdGljWlVDUHlVU0l6TkJfOGY1N0UyUTZabHFYbEVNOXpKRFEycVBQMXQ2T3FzaUM5MGdtNGRKUQ?oc=5",
+     "published": "2026-12-29 14:00",
+     "tags": []
+    },
+    {
+     "title": "중동전쟁에 드러난 공급망 취약점…핵심 공급·수요기관 38→78곳 확대",
+     "source": "아주경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRcUFXVFA3RncwVlJkejlfc1djLVhtMmEzdmh6MllkZVlKdWFOdzVuSWdPZkZtVXl3c0pZT3dfenlRd3JkdjZEOWpwYXM4Q3dqcDBZLU5MS19vUQ?oc=5",
+     "published": "2026-12-29 14:00",
+     "tags": []
+    },
+    {
+     "title": "우크라이나는 새해 휴전 교환을 통해 700명의 전쟁 포로를 맞이할 것으로 예상된다.",
+     "source": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjhjSGY5VmV0Z1VseVN0QkFmM2F0dTFQVmZpOFdPUXJsVEVLLWVaZzFfemhTUi13Y3BpZ2VYMXp0STBlbklnVERzWjJFckVZZHNJTjRIS0ZkaEV3RDhGWENNS0FRUUhfZUYzRnF1by1fZ0NUSGpmd0hUNnhSUmV1UjBUTkc3dzNmSTZBRWNQc0FIRkwyYnJmWFNWcTNUUm9icDd3ajBHLVlEZw?oc=5",
+     "published": "2026-12-29 13:04",
+     "tags": []
+    },
+    {
      "title": "[SF 2027 전망] 2027년에도 이어질 ‘미완의 전쟁’",
      "source": "시큐리티팩트",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52a00yYVJ4VlZ2dERkcTd2ckZ3QnBYT0V0S2tUWnlQRDVRdy0tYVpTRTE4YjB6RURzdmtJVnNIanlYN0tETTM1elBBUTYtT0VTWnJMUnhaaXVhNUtYemh4Mw?oc=5",
@@ -824,6 +866,13 @@
      "tags": []
     },
     {
+     "title": "우크라 \"美 쿠바공습, 푸틴만 대담해질 것\"…무기 지원 차질 우려",
+     "source": "부산파이낸셜뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HUGZmZWRYQ1VkSUQ1eE1FMm9takVKVnE2MXR5d05mb3M4b2gwUHdCejYzbkZqc0dZakIxdWZvMGRkdTRCdWllVVFzeF8zaDk5bm16RVJVX0J0SExL?oc=5",
+     "published": "2026-12-29 10:14",
+     "tags": []
+    },
+    {
      "title": "러시아의 우크라이나 공습 확대…전쟁 피해액 2200억 달러 전망",
      "source": "파이낸스투데이",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5weDJqdXJJYjRUYVA1MlN3NjdvaFQ2SWN2ZnlQcW1tbjFnUVlaS19pMDl2bFZ5c2RjWXplQ0RidTJ3ek4yeElkcTAyWW4zN0hFT285X2VxbUV4a3pQVFd4dVh3dUJBQi1yWkZiWg?oc=5",
@@ -842,48 +891,6 @@
      "source": "대한경제",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTkJadjJMUkw3WktsZVY2NGRwT0RaUVliWGdMRzRMZk5hTXAxLTZkRWh3OTd6VTZWbEd1U3JrTjNRMlBDTktzMkdGeW1GZzltRXB2WXBTM2c0TGU4c1dHcGZDVTJoQXFUTnpreDE3Rjc0Ym8?oc=5",
      "published": "2026-12-29 06:01",
-     "tags": []
-    },
-    {
-     "title": "\"가자전쟁 발발 후 팔레스타인인 7만5천명 사망\"",
-     "source": "연합뉴스 한민족센터",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44VlJMMFQ5dFhmVDRrOVBPcTh0RTVpNnJlLUlvdExEMk9jZ0ZpRGRHelFpV21CckVrdHgycHlDMjc3Nm9CVVRneDVhampmV295bDJFSXpjWVRXcGZaTjl0MFJMNDhEZkh4VDNaajZ4ZG9GWUR5?oc=5",
-     "published": "2026-12-29 04:48",
-     "tags": []
-    },
-    {
-     "title": "[기획시리즈:유럽의 전쟁] 실전 군사력 비교...나토+우크라이나 vs 러시아+벨라루스 ② 기갑 장비와 포병·탄약",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2tIbFVMVjd0ZktKUkk0MmlGWDhYV05rS0tnODhvOW12R2RpV3JyWU50eVNxUkJETVZLVkRsN2FYR1Bzb20tS3duRVM2a0xmOExMa0VyY2tUVWhPYkIweDk1VUpTMWMtOXhNRVgyenRKSXdDeEhqMy1CbDFBODNsdk5R?oc=5",
-     "published": "2026-12-29 03:06",
-     "tags": []
-    },
-    {
-     "title": "러 외무 \"우크라와 영구 휴전 없을 것…러 이익 존중해야\"",
-     "source": "news.sbs.co.kr",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWswNjZQU29uOFJSbXlPTVB5MzNYdlgxNmplQUNIOHplQWxCRlh4a2p2Wmp2OEl2aW50TE8yQjJ5ajd0dnNiRVhMQnBIb0Jya0s5YkthSGw3UzBEcFI0Y3JpcWpNRFJIRmh6NVFZYjNhejdTc3VING9sejJRQ2JiWUxrMzZ1ZnBqdFp6a2FGNA?oc=5",
-     "published": "2026-12-28 20:45",
-     "tags": []
-    },
-    {
-     "title": "러시아 \"우크라이나와 영구 휴전 없다\"…새해에도 전쟁 지속 시사",
-     "source": "파이낸셜뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DN1laSXFHRVQwNjVWNy1pM0hpTktQS0tkelBnakFVNnEtTEhGMU1HdWZlaDNIRXJQYkl2Q1NMSTVGSXNGM3FqTEhCM3hiUllIY0t2MUZOQ2R1Zw?oc=5",
-     "published": "2026-12-28 20:11",
-     "tags": []
-    },
-    {
-     "title": "러시아·우크라이나 성탄 휴전 종료…우크라이나 12명 사망",
-     "source": "재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiazdVdUFvbXpwazlfUURpT1hUR3hFTDNCdGVjdV9yMEoxTWo2SjZWY3BTSTdHS1k0N0pkSmdKdEQtelM5VjRUeDJwZw?oc=5",
-     "published": "2026-12-28 17:23",
-     "tags": []
-    },
-    {
-     "title": "'성탄 휴전' 끝나자 포화‥심상찮은 유럽 동부",
-     "source": "MBC 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tS2Y1MllpRHk4TlVNM01RY0NfdTZBcWFGZlJTdTBSN2d3b25oSVBLSDQ5X2Y3TDltTTBGVFRHNnRmZWhqV3dIdGxHYl9seUF6blVXSVdrNXF5U0pnZTIyN0dGOVpKaGhGMFFyY2NwcUc5clJfRHIzSTVn0gF6QVVfeXFMT3BVUFhSc0N5XzZGZ0loYkdOSDJneGx6Z1N0ZnZFRXpkUjNockloMnRGVlBjSW5YNmIzT09Ga0NrUnRVTHV0UzkzZFFlMXNtNjBBM3QwdXpxV0gtYlZ2M3hQR2w4VlBZdDRERUFjbFl1VnVfQi1GVm15d2c?oc=5",
-     "published": "2026-12-28 15:26",
      "tags": []
     }
    ]
