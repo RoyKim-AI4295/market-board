@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 23:39",
+ "updated_at": "2026-12-31 01:50",
  "errors": [],
  "items": [
   {
@@ -520,9 +520,9 @@
    "name": "나스닥 종합",
    "unit": "pt",
    "decimals": 2,
-   "value": 24924.17,
-   "change": -12.16,
-   "change_pct": -0.05,
+   "value": 24750.35,
+   "change": -185.98,
+   "change_pct": -0.75,
    "date": "2026-12-30",
    "history": [
     {
@@ -763,13 +763,13 @@
     },
     {
      "d": "2026-12-30",
-     "v": 24924.17
+     "v": 24750.35
     }
    ],
    "source": "Yahoo Finance (^IXIC)",
    "time_label": "장중 (확인 시각)",
-   "time_us": "12/30(수) 09:39",
-   "time_kr": "12/30(수) 23:39"
+   "time_us": "12/30(수) 11:50",
+   "time_kr": "12/31(목) 01:50"
   },
   {
    "id": "sp500",
@@ -777,9 +777,9 @@
    "name": "S&P 500",
    "unit": "pt",
    "decimals": 2,
-   "value": 7394.69,
-   "change": 1.29,
-   "change_pct": 0.02,
+   "value": 7344.97,
+   "change": -48.43,
+   "change_pct": -0.66,
    "date": "2026-12-30",
    "history": [
     {
@@ -1020,13 +1020,13 @@
     },
     {
      "d": "2026-12-30",
-     "v": 7394.69
+     "v": 7344.97
     }
    ],
    "source": "Yahoo Finance (^GSPC)",
    "time_label": "장중 (확인 시각)",
-   "time_us": "12/30(수) 09:39",
-   "time_kr": "12/30(수) 23:39"
+   "time_us": "12/30(수) 11:50",
+   "time_kr": "12/31(목) 01:50"
   },
   {
    "id": "es_fut",
@@ -1034,9 +1034,9 @@
    "name": "S&P 500 선물 (E-mini)",
    "unit": "pt",
    "decimals": 2,
-   "value": 7454.75,
-   "change": -0.25,
-   "change_pct": 0.0,
+   "value": 7425.0,
+   "change": -30.0,
+   "change_pct": -0.4,
    "date": "2026-12-30",
    "history": [
     {
@@ -1277,13 +1277,10 @@
     },
     {
      "d": "2026-12-30",
-     "v": 7454.75
+     "v": 7425.0
     }
    ],
-   "source": "Yahoo Finance (ES=F)",
-   "time_label": "최근 체결",
-   "time_us": "12/30(수) 09:25",
-   "time_kr": "12/30(수) 23:25"
+   "source": "Yahoo Finance (ES=F)"
   },
   {
    "id": "nq_fut",
@@ -1291,9 +1288,9 @@
    "name": "나스닥 100 선물 (E-mini)",
    "unit": "pt",
    "decimals": 2,
-   "value": 28083.25,
-   "change": 62.5,
-   "change_pct": 0.22,
+   "value": 27931.75,
+   "change": -89.0,
+   "change_pct": -0.32,
    "date": "2026-12-30",
    "history": [
     {
@@ -1534,7 +1531,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 28083.25
+     "v": 27931.75
     }
    ],
    "source": "Yahoo Finance (NQ=F)"
@@ -1545,9 +1542,9 @@
    "name": "국제 금 (뉴욕 선물)",
    "unit": "달러/온스",
    "decimals": 2,
-   "value": 3554.9,
-   "change": -9.3,
-   "change_pct": -0.26,
+   "value": 3543.7,
+   "change": -20.5,
+   "change_pct": -0.58,
    "date": "2026-12-30",
    "history": [
     {
@@ -1788,13 +1785,10 @@
     },
     {
      "d": "2026-12-30",
-     "v": 3554.9
+     "v": 3543.7
     }
    ],
-   "source": "Yahoo Finance (GC=F)",
-   "time_label": "최근 체결",
-   "time_us": "12/30(수) 09:25",
-   "time_kr": "12/30(수) 23:25"
+   "source": "Yahoo Finance (GC=F)"
   },
   {
    "id": "gold_krw_est",
@@ -1802,9 +1796,9 @@
    "name": "국제 금 원화 환산 1g",
    "unit": "원/g",
    "decimals": 0,
-   "value": 152403.0,
-   "change": -822.0,
-   "change_pct": -0.54,
+   "value": 152174.0,
+   "change": -1051.0,
+   "change_pct": -0.69,
    "date": "2026-12-30",
    "history": [
     {
@@ -2041,7 +2035,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 152403.0
+     "v": 152174.0
     }
    ],
    "source": "국제 금 × 원/달러 ÷ 31.1035 (계산값)"
@@ -2052,9 +2046,9 @@
    "name": "WTI 원유 (뉴욕 선물)",
    "unit": "달러/배럴",
    "decimals": 2,
-   "value": 77.34,
-   "change": -1.59,
-   "change_pct": -2.01,
+   "value": 76.8,
+   "change": -2.13,
+   "change_pct": -2.7,
    "date": "2026-12-30",
    "history": [
     {
@@ -2295,13 +2289,10 @@
     },
     {
      "d": "2026-12-30",
-     "v": 77.34
+     "v": 76.8
     }
    ],
-   "source": "Yahoo Finance (CL=F)",
-   "time_label": "최근 체결",
-   "time_us": "12/30(수) 09:25",
-   "time_kr": "12/30(수) 23:25"
+   "source": "Yahoo Finance (CL=F)"
   },
   {
    "id": "brent",
@@ -2309,9 +2300,9 @@
    "name": "브렌트유 (런던 선물)",
    "unit": "달러/배럴",
    "decimals": 2,
-   "value": 85.53,
-   "change": -3.84,
-   "change_pct": -4.3,
+   "value": 84.88,
+   "change": -4.49,
+   "change_pct": -5.02,
    "date": "2026-12-30",
    "history": [
     {
@@ -2552,13 +2543,10 @@
     },
     {
      "d": "2026-12-30",
-     "v": 85.53
+     "v": 84.88
     }
    ],
-   "source": "Yahoo Finance (BZ=F)",
-   "time_label": "최근 체결",
-   "time_us": "12/30(수) 09:25",
-   "time_kr": "12/30(수) 23:25"
+   "source": "Yahoo Finance (BZ=F)"
   },
   {
    "id": "usdkrw",
@@ -2566,9 +2554,9 @@
    "name": "원/달러",
    "unit": "원",
    "decimals": 2,
-   "value": 1333.45,
-   "change": -3.69,
-   "change_pct": -0.28,
+   "value": 1335.65,
+   "change": -1.49,
+   "change_pct": -0.11,
    "date": "2026-12-30",
    "history": [
     {
@@ -2809,7 +2797,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 1333.45
+     "v": 1335.65
     }
    ],
    "source": "Yahoo Finance (KRW=X)"
@@ -2820,9 +2808,9 @@
    "name": "원/100엔",
    "unit": "원",
    "decimals": 2,
-   "value": 819.5,
-   "change": -2.87,
-   "change_pct": -0.35,
+   "value": 820.1,
+   "change": -2.27,
+   "change_pct": -0.28,
    "date": "2026-12-30",
    "history": [
     {
@@ -3063,7 +3051,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 819.5
+     "v": 820.1
     }
    ],
    "source": "Yahoo Finance (JPYKRW=X)"
@@ -3074,8 +3062,8 @@
    "name": "원/유로",
    "unit": "원",
    "decimals": 2,
-   "value": 1415.0,
-   "change": -11.75,
+   "value": 1415.1,
+   "change": -11.65,
    "change_pct": -0.82,
    "date": "2026-12-30",
    "history": [
@@ -3317,7 +3305,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 1415.0
+     "v": 1415.1
     }
    ],
    "source": "Yahoo Finance (EURKRW=X)"
@@ -3328,9 +3316,9 @@
    "name": "비트코인",
    "unit": "원",
    "decimals": 0,
-   "value": 65383000.0,
-   "change": 530000.0,
-   "change_pct": 0.82,
+   "value": 65548000.0,
+   "change": 695000.0,
+   "change_pct": 1.07,
    "date": "2026-12-30",
    "history": [
     {
@@ -3571,7 +3559,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 65383000.0
+     "v": 65548000.0
     }
    ],
    "source": "업비트 원화 시세",
@@ -3583,9 +3571,9 @@
    "name": "이더리움",
    "unit": "원",
    "decimals": 0,
-   "value": 2118000.0,
-   "change": 45000.0,
-   "change_pct": 2.17,
+   "value": 2112000.0,
+   "change": 39000.0,
+   "change_pct": 1.88,
    "date": "2026-12-30",
    "history": [
     {
@@ -3826,7 +3814,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 2118000.0
+     "v": 2112000.0
     }
    ],
    "source": "업비트 원화 시세",
@@ -3838,9 +3826,9 @@
    "name": "엑스알피(리플)",
    "unit": "원",
    "decimals": 0,
-   "value": 1012.0,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "value": 1006.0,
+   "change": -6.0,
+   "change_pct": -0.59,
    "date": "2026-12-30",
    "history": [
     {
@@ -4081,7 +4069,7 @@
     },
     {
      "d": "2026-12-30",
-     "v": 1012.0
+     "v": 1006.0
     }
    ],
    "source": "업비트 원화 시세",
