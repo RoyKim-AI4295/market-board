@@ -1,6 +1,12 @@
 {
- "updated_at": "2026-12-30 10:59",
- "errors": [],
+ "updated_at": "2026-12-30 14:06",
+ "errors": [
+  "노란봉투법 (노조법 2·3조): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%85%B8%EB%9E%80%EB%B4%89%ED%88%AC%EB%B2%95%20%ED%8C%90%EA%B2%B0%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "양도세 · 장기보유특별공제 개편: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%96%91%EB%8F%84%EC%84%B8%20%EA%B0%9C%ED%8E%B8%20%EA%B5%AD%ED%9A%8C%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "가상자산: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EB%A6%AC%ED%94%8C%20XRP%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "트럼프: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EA%B4%80%EC%84%B8%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+  "전쟁 · 국제 분쟁: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A0%84%EC%9F%81%20%ED%9C%B4%EC%A0%84%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko"
+ ],
  "topics": [
   {
    "id": "sapa",
@@ -13,10 +19,38 @@
    ],
    "items": [
     {
+     "title": "전기안전공사, 중대재해처벌법 준수 인증 'A등급' 획득",
+     "source": "한스경제",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pNXNkREVGQmI0b1dtLW1PRkN4cDQ2aXdBYUtWeC11dGtKYnY0b2JjbnFfVXRCSEpQdUJLT2V5NktYYTg5VWZ1dzZKbVZjbEtGQVBtNVV1d2psdUluZDhtYmpVd3p5SDJJUWN30gFvQVVfeXFMTVVBdG43ckJNZXlfendLN05FMndlSTA2RUpxSWhWWGRONG9DZFZjcmM5cVR4QjI3TUxWRGRmbmpxMGhiQmcySXNJU2poaUtReHdtWTBVODFqOGM1YUJKMWp0RWU1bzl1RmhLSjFRazdn?oc=5",
+     "published": "2026-12-30 11:15",
+     "tags": []
+    },
+    {
+     "title": "중대재해처벌법 이후 달라진 산업안전 시장…성봉안전, 발끝막이판 넘어 추락 예방 기술로",
+     "source": "기업경제뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NME5wX2JhVTB2cjF5eGVwUDFHWGExZGNNNFI4aGMxM1k0MFhZLUgzNWc0dl93YmxiTnFCVnFnT2ZzRlJIZ3NkQmVBSXhlRnJUbk5ad2UwVXR6dVhLek9lZHBQTzZldVk1UE03cWRoajJPMVV2eFE?oc=5",
+     "published": "2026-12-30 10:39",
+     "tags": []
+    },
+    {
      "title": "천안 반도체 공장 신축현장서 노동자 2명 추락 사망…중대재해처벌법 적용 여부 조사",
      "source": "메가충청뉴스",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQc3RkSk9WanZFUlJaS1JzOTVvTXlIT21aTXFJUVZYUkstZEdtUUkxUU9hTXBhdlJfd2NibkxFT3VwVThwMlVYNFFOR1JybjNwcWlORzBpV1ItU1NxOFZYUHA1YTFqN1NncnN5cQ?oc=5",
      "published": "2026-12-30 07:45",
+     "tags": []
+    },
+    {
+     "title": "같은 죽음은 왜 되풀이되는가 : 중대재해 감시 플랫폼 공개 시민포럼 후기 - 빠띠_시민기술의 토론 | 내 손 안의 광장, 빠띠",
+     "source": "캠페인즈",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LLTY0dVlaWk9BVjFTQmx0WkZRNmhfellXVkVWTWNhanFablg0ZHZ5T2N6X3FTcE1pdUdZamRrRER0RnB5UmlOY2FiOWNOUQ?oc=5",
+     "published": "2026-12-29 22:35",
+     "tags": []
+    },
+    {
+     "title": "항만건설현장의 중대재해 의무 이행사항 상시 점검한다",
+     "source": "서울Pn",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcWxvN0VEUF9VNWc3NVI5SDc0dnVkMnFmM1dCMGVaSUZ5U0xVWE1rMEhuRE9VUXpfdGlsYnhFVkxzUHZFa19JbHpVbDc1QThZVWl2RmJDRWJlcWswbmlVYXRuZ0tmdW1CZThpTHRNeXhqRWlYV1Vqb3RuUTc4Q0U2Rk9wcjc?oc=5",
+     "published": "2026-12-29 22:09",
      "tags": []
     },
     {
@@ -43,15 +77,8 @@
     {
      "title": "전기안전공사, 중대재해처벌법 준수 인증 ‘A등급’",
      "source": "에너지신문",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JX1NvTTNkV2Q4Y204RFZDU2E5QmNNMzFTM2UxRkljcTF2ZFRodDZ1SG9pam5PanpHQWZBQkdHN2puMG5UVmdIRkdGTC1qTjcwbFYtbGlHdVQtQi1tOUtxd3pWSzdMMmNCQlhrWmVpUVRwZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OUnpwcWY5cjdOUV9McXFrbnRaNjNqdEJsZ0p6Mm5FR0o3R2thclNSZENZMW9nSWVFakNZY1FPbEhaZmJSVEhmd2tONF9rRmVtQVNsRXAxRnc2djIzdXZEdlRDMzBjTWdiV1ozancyRi0?oc=5",
      "published": "2026-12-29 19:10",
-     "tags": []
-    },
-    {
-     "title": "전기안전공사, 중대재해처벌법 준수 인증 ‘A등급’ 획득",
-     "source": "뉴스캐치",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MR1p0MWpwWW9kc19GdVFST21SWlM4TEVaOVVxai1yM28xNnRZbDR3OE5ZOWw0VjlnQ3dQT0RRMEd1RW1WdldMWlF1ZVhWX0kwdm5ObGl6a3RoV0lhY19FRVlCdkpvcnpEbHFMOUs3Yw?oc=5",
-     "published": "2026-12-29 17:56",
      "tags": []
     },
     {
@@ -73,27 +100,6 @@
      "source": "전북제일신문",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFaEhLdTF3dTFCellKd0dFMGJNVDl1Qk1SUVUtWFo5NHoyX3lJd01uNFZsR1JiSk5abEhtcFBZVG9hbEhXXzNGUHlZckN3LWRiYl81RW1UVmtrTmFnUHBZcjk1ZTJnLXY4MEE?oc=5",
      "published": "2026-12-29 14:54",
-     "tags": []
-    },
-    {
-     "title": "전기안전공사, 현장 중심 안전경영 결실… 중대재해처벌법 준수 인증 A등급",
-     "source": "에너지데일리",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95RkpMNW42QUViY2ZERU5MWlczcjQ3T1RoZFR3aWtteTZpOUdrY2UzUEFJM254NDhTcHU4VUN5ZUp0a0ktN0p6X2x1NjVmQ2pSWVY1OC1meHpUMTduQnlVYmpFTmE3clQ1MVh5MEpEbWRudw?oc=5",
-     "published": "2026-12-29 14:00",
-     "tags": []
-    },
-    {
-     "title": "전기안전공사, 중대재해법 준수 인증 A등급 획득",
-     "source": "산경e뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaX1pubjQ2TEFCX1hQWUEyWDBvbTNOZzdDZkd1WXNzWF9ob2NBcDE1ajJaSXIwTjRWcW5mbHBkM1VncVROSURuNVkyQUc3clNFOVdkaTJBUF90ckNYSGMtX1hyYnJsNmM?oc=5",
-     "published": "2026-12-29 13:50",
-     "tags": []
-    },
-    {
-     "title": "ISO 45001 인증 있어도 중대재해처벌법 면책 불가…반기 점검·위험성평가 필수",
-     "source": "뉴스N연합",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiSk1OYjNGQ29ydGxMM2tWOFV2MjNhWHpvR2VYTlVGRWI3TWRiY1RqN3hDTEx1SFA4YzdoejV3WFQxUDQwS05WTEhR?oc=5",
-     "published": "2026-12-29 13:39",
      "tags": []
     }
    ]
@@ -315,6 +321,41 @@
    ],
    "items": [
     {
+     "title": "나스닥 이틀째 하락, 쿠바 공습·국채금리 겹악재",
+     "source": "kmjournal",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50am5DRjItUEpqQmQ3WjdUT2RKMVpMUGdLbGNVVWozM1hyVU1XckwxaVJtWXN3LWRQZzdXcVFvRWVlR1EyZWo2bTlqajZHX090dUxpZnhINUlXRjZ6X1ZVMVVGX1NUUU9jdC1R?oc=5",
+     "published": "2026-12-30 12:02",
+     "tags": []
+    },
+    {
+     "title": "S&P500 선물, 산타랠리 약화·FOMC 의사록 대기속 하락…美 국채금리↓",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCYWtVOEdoWjZLekxKdzliSE5MUEZZNndkWnJZSkpSdUw2WGF5eHVDMm1CNTJtTkx3Q1FLNlFwVjV5ZlpfOHV5MzgxeXRfRS1NTmhZUnUyMl95N19FaGd6SmpDZW4tQ2xLRjhLMUhsZFA?oc=5",
+     "published": "2026-12-30 11:44",
+     "tags": []
+    },
+    {
+     "title": "국채금리 5%대·기술주 약세에 뉴욕증시 하락…나스닥 0.62%↓",
+     "source": "공감신문",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTVBxNWhvLUxpUWlreXBkaE1pYVZZT0xsTVlBbHVjaFpScUkzWnVtemREMExHbzZsTzRhSVhzajFyU3E2MUhHVEN1cFBQZVNKcFRDNUsxYlJnTzlYMGpXVEpQYUFXREdU?oc=5",
+     "published": "2026-12-30 11:28",
+     "tags": []
+    },
+    {
+     "title": "FOMC 회의록에 쏠린 뉴욕증시...AI·반도체주 ‘고금리 폭탄’ 터지나",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRElZRDNiQkJWTm1xTHJ4YVJIMURlWmd3ZjNHcWUyVmdnR09uZ3NVZTREVVF2TkJrT3BGOFl3U2xrYXhERGZIV2FlNmJEU0lxcXd6SWpZVnZ3YjJRdFd0YWpDNFFLQ25VZnlnNW1EOEQzLXBVTnRnaDJRUEdSYUxGNQ?oc=5",
+     "published": "2026-12-30 11:05",
+     "tags": []
+    },
+    {
+     "title": "美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qRGppUmlPZGxDRVY5X05WRXp0UFp3VWVhejlqQWQzb3lUWW5vdkdVcXpadnVod2M2bVhXbUJnRjhvMDU3Rm56M0drLTNPOVdRampRMFVyNEN0dw?oc=5",
+     "published": "2026-12-30 11:01",
+     "tags": []
+    },
+    {
      "title": "비트코인, FOMC 의사록 공개 앞두고 하락…국채금리 상승에 흔들[코인브리핑]",
      "source": "뉴스1",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ekc4ekVQTUprMzY5ODZQRk85eVVSazdxSjduLWVwMWlvMzNYSmlhNFpjbEk4ak8tUndwbmNKUWV5Rnp6UFVnMGw2WktWbUZaWnV0MUVXLXNZc2E1b25CTW9PQk1CZw?oc=5",
@@ -336,10 +377,10 @@
      "tags": []
     },
     {
-     "title": "S&P500 선물, 산타랠리 약화·FOMC 의사록 대기속 하락…美 국채금리↓",
-     "source": "KB Think",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QbmsyQWtrVTBnRFFIYkN1TmRzWjVtd1d3azZBc3lSSWl4MUxlem1PbWtpU1F5QzlKTTRmYzBld253cjcxRnp3cG9MTTBib295dzR0T2NUUERSeldyYmZkd3NRMzFKeVd1a1VLeTB6RVJXUQ?oc=5",
-     "published": "2026-12-30 09:44",
+     "title": "미국 금리 내년 1분기 두 차례 인상 전망 고개…1·3월 연속 인상 확률 60%",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bEdlUkk1b2FhT1JtTlVTdk5iSmhCNGFzUWdibjhZNXFOU3RNdExXeUFwWUZZSGhPWUtueUQ4NF93UWQyWnpTLWFxam9MTjF2Wk16SWxEZ0ZMaGkzdEZyYmxwT3o3bGNXOGVWZA?oc=5",
+     "published": "2026-12-30 09:43",
      "tags": []
     },
     {
@@ -357,45 +398,10 @@
      "tags": []
     },
     {
-     "title": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5VtIBeEFVX3lxTFBoakFIYUdmOGFPYmFwUXBJTWM1bnRsLXk3eTJqUldZM3I4RUhDT0dkZEZKVlJOem81NWdOX0ptZ2xuNHd5NnB2YWZlZjJqa2Y3aDgzTmMwVHRiMEJURG5SSFpDMTVBZXg5cllfZEtwZnJLZnNfWVB5Vg?oc=5",
-     "published": "2026-12-30 09:11",
-     "tags": []
-    },
-    {
-     "title": "\"美 연준, 유가 하락에 내년 금리 한 차례 인상 후 동결 전망\"",
-     "source": "뉴스투데이",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QM1Z0b203TkZVYjZRTjVXSWRVaWI0YldReEx6NGR3d3JWdlozdi1makVBQ2dHdEFYcndBUXN5RWZidXI1RlVIQklzY2tTcDVYTHBOQnhmLV9IMV9jQlE?oc=5",
-     "published": "2026-12-30 09:05",
-     "tags": []
-    },
-    {
-     "title": "연준 추가 금리 인상 확률 85%…반도체·AI 성장주 흔들리나",
-     "source": "핀포인트뉴스",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSU1MaFdVTkNqbmF5NV9vS19SNDNwUDFBcGctbEJ4TUdKbnVzbGxJVjBuSlo0Z0V3dmI5WDU0ZTN0a185dGhZcGNMN3hKRDBjQWRqRWFWOG1HTEZkNEU2Umhtcm1JZk5pUVBPODBOcTcyNDQ?oc=5",
-     "published": "2026-12-30 08:48",
-     "tags": []
-    },
-    {
-     "title": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX1liQmh3dGplSWhXdFByMUFic1lrcXlMVjEzZnBqNmU4aVIyVTdzOVdGVWRSUG5wMmpyRVgxdllOWFE1eVI5bnZBVThWaUpHUzJnRFhyRmFrelHSAWBBVV95cUxQTVZIb3k3VlUySVQ2LUlFa0d0TzRCQndJdFlleGNiQnB2MFdTc2JQM1Z0bjZwQzh4N0kwbUY5alFSNmE0ekh2a2pJMjBxQ1dKdi1KQmxJQ0hDTTZqZ3ZOYlQ?oc=5",
-     "published": "2026-12-30 08:19",
-     "tags": []
-    },
-    {
-     "title": "[금리·물가 예측] 10년물 5% 뚫렸다…연준 1월 인상 86%, 하루 3%p↓",
-     "source": "코인리더스",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NNXJ4VkdmSEdPYl9zajg2U2pGaEFWa25UdEZSSW03dlRUR0hlcVMyendCZjVFVGVXV2hzZlFvM0JUcVphMGZSZDlR?oc=5",
-     "published": "2026-12-30 08:05",
-     "tags": []
-    },
-    {
-     "title": "美 국채금리 뛰자...뉴욕증시 '이틀째 하락', 기술주 '뚝'",
-     "source": "초이스경제",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iT1VJaHNKeEh2ZU5wQWNmTDZ0RW03SUFaYzlvVEVDTWdNUVZINzA2cldRRElwX1JaaEJXWjhET19wb2xrUkI0RGtKNnVoMU9RenFCM0JNbVljNVk3VGpGWTZGb0h4aXZRbkFFNHZ4VdIBc0FVX3lxTFBtSTE2Z05pdGI1Sk51TnNsN2E0ekVndzE5c3pwTkxXT0lqNVdMRWJId2UzM3UxTjhnMm16SlFJdkRIbjlFUHBiNDZMMnZ0ZTVORHhCR2cwc1Z2RG5XSUNTSkZkQTVQTURQZ3ZLM0NkVDBCTTg?oc=5",
-     "published": "2026-12-30 08:02",
+     "title": "美 국채금리 상승에 산타 랠리 ‘흔들’…마이크론 7거래일째 하락 [뉴욕증시]",
+     "source": "매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9MckcxeVI0cEZpc3RtWmhhWldrVnhlbkxGNkxRU203LXhBd08yeHJoU05QbDk2STlNeFVWci1FTGdsQmJqd3c?oc=5",
+     "published": "2026-12-30 09:15",
      "tags": []
     }
    ]
@@ -417,6 +423,13 @@
      "tags": []
     },
     {
+     "title": "미국 집값 1.9% 올라도 물가 빼면 17개월째 하락…시애틀 월세는 상승",
+     "source": "사례뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jS1ZIWmZNUnhJeGtfZjlKdjk0ZXZZQU1VNzB5TVd4NDZYTXlCSG0zUXdDSHRZcmx4NVV6Vk1rR3NEUW1HZE01cjVPZC1vc3hfVUdXcXQ5VlhSWDlLZ3NtY2lkRS1sdnkwWlF30gFvQVVfeXFMT2xIV05TM0dlbF9TeFVYcUJVMWtveUptS2RfR0pqU1cybl9uaV91Ny1mWW03RWlsZkQtNHd6cVFxNFVtdi0xSkRPLWpKMlpjN0xxU1J0d0MxbURPMEY0UGZ3Z1R0RVRlMGFKd2pVX3c0?oc=5",
+     "published": "2026-12-30 08:07",
+     "tags": []
+    },
+    {
      "title": "[금리·물가 예측] 10년물 5% 뚫렸다…연준 1월 인상 86%, 하루 3%p↓",
      "source": "코인리더스",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NNXJ4VkdmSEdPYl9zajg2U2pGaEFWa25UdEZSSW03dlRUR0hlcVMyendCZjVFVGVXV2hzZlFvM0JUcVphMGZSZDlR?oc=5",
@@ -428,6 +441,13 @@
      "source": "토큰포스트",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OZGt1VWozSXJCSExMamkzeWJ6MlRwU2VfdFE3d0lSZTVMS3k2dS1hMmlFTWtPcWw3Q1pZOWRLb1I5SjRsUEtnSnloby1uNWNxclY2R2dTWdIBXEFVX3lxTFBjV1ZEY1NrcHd2TDBYNDE5V1BSSmNlaGdYcEVnaXpPNU4xUVRaS2VUR2JBNFNwZ3lXM3FTdlhiVnBmMDk0NGJwejJFS1BiWW9oM01xVERzUUw2eTlX?oc=5",
      "published": "2026-12-29 21:10",
+     "tags": []
+    },
+    {
+     "title": "[물가] 물가는 왜 계속 오르는가",
+     "source": "브런치",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYYUxXWHN4TjRJRFlDWDZTelUxYTY1eEdCemxwWU1tSUdLazRmY2dfQ0lOVXV1cERlb3Iyei1PMC00RXppcU1Eak5R?oc=5",
+     "published": "2026-12-29 18:52",
      "tags": []
     },
     {
@@ -452,6 +472,13 @@
      "tags": []
     },
     {
+     "title": "월가 전문가 \"AI 반도체 공급난은 일시적 물가 충격…연준 긴축 근거 안 돼\"",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93R3IwRFlRajFkcmFSMVVqdmU5OGRtcGROb010VkhIVkhrWEJOSmtvTmJzalBtUDc3YlctbUJIVWtLRkZienNDcnNLaGVFTlhMRzREOUFNYU12ZUJkUVZVRndhVVRSTmZpNXlYeFBXaDEwQQ?oc=5",
+     "published": "2026-12-28 13:44",
+     "tags": []
+    },
+    {
      "title": "미국 10년물 국채금리 5.04%, 물가 기대만 오른 걸까요?",
      "source": "네이버 프리미엄콘텐츠",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNy1PUVJtVm90bThxUkowSDVEeW5Ld09kcFNIQzdHMXM0eDgyMnFMWjZtSXpNWmM3OENJUGlCZUJpWmZNSXBBTVJodEJmbTFzR29SSEZqek9RS05JSG1ua21scEQ3SW9OVk9JaWJQbFFKLU5BRGtxWEZsSDZzR015XzJFaVRoZHBRMXhFcWhoRlE?oc=5",
@@ -470,27 +497,6 @@
      "source": "머니투데이",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11cjJqdS05RGNZM0pRSTlWcXVHSXppRndxZGFQRjBCWUc2ZndDZ01tYmYwLXRPYVA0RjdSSGhfZnYtTzR5OHdnTmlCVUZtcXFxYjdHQnBqV1hQVDdNN2JiYzc1NTIwUEdt0gFuQVVfeXFMTjJOdjRhOTZVZVdiTngwRVhqeDNqSjdmekdwZ0JSMi0xdUdRTTRkRG4tZDdZVGVTX1JzT1dHTm5NQnNZZGZMclRtWGZjU0h6Q3ZuTkpVTlhnZWhBdmk1UlhrdFY0VlpKVkZKT3I5REE?oc=5",
      "published": "2026-12-27 15:56",
-     "tags": []
-    },
-    {
-     "title": "전쟁·부채·인플레 다 터졌는데 올해 금시세(금값)는 왜 반토막 ?... 금가격 추락의 이유",
-     "source": "위키트리",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XOWtCcnN1OWFMeEZEdEJrU2FoZG9mbUJRQlNMRFBYMjlfWjFHN2tma1pQLWcyMS10ODNVWVFiejE2Tm1SY2xBTFhONXktZFBwUnFIekdR?oc=5",
-     "published": "2026-12-27 14:27",
-     "tags": []
-    },
-    {
-     "title": "모로코 소비자물가지수, 2026년 7월 1.0% 하락…식품 가격 내려 - 뉴스 및 통계",
-     "source": "IndexBox",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3RuWER2TTI4MnlxQlJoN0lsaThjYzFjTHF5U01PY18wcGw5YUJwc2c3SU93UGxzYzBrX2dfVFBCdWdiaFBXVGx4dGJhalZ5ZVBrUXMyRUhUUXBxMkVaSFV6YlpreVAtazdmMl9RdUtBcU1pSlVaZzJXcjQxUko2ek9sTDZhTjVMVUNz?oc=5",
-     "published": "2026-12-27 07:12",
-     "tags": []
-    },
-    {
-     "title": "모로코 소비자물가지수, 2026년 8월 전월 대비 0.8% 상승 - 뉴스 및 통계",
-     "source": "IndexBox",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIbDRpQURwN3VEY3d4UE5remJyLXlIWjJDQTNld3RjekxQVFEtUWhIcGVsY1FhUzhpUGgxSW42YU9SNEhkT3c3VGpROUNNOXl6dlk5YVpTZm96YXM0d1A2eWNyUFFYdEV0Mk8ydDdYZmRLa3E5VlZGNA?oc=5",
-     "published": "2026-12-27 07:12",
      "tags": []
     }
    ]
@@ -697,6 +703,13 @@
    ],
    "items": [
     {
+     "title": "美 국채‧달러화 강세 등에 12월29일 국제유가 하락",
+     "source": "에너지신문",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LTDFteVMtVXZtaFZ1ckt6SmROZGxFUU5wdWE5YmttOHlpbXNxcW96Ukd1ZUFHWTN1SnpJUzRnX3lSU0lwMEsxRFFSSEhXNWRTbGJlcGdWOTNSVkRiY3RSWGVramdsaVQ3NDdjN3BvbW9pZw?oc=5",
+     "published": "2026-12-30 11:35",
+     "tags": []
+    },
+    {
      "title": "국제유가 지정학적 불안에도 약세…브렌트유 89달러",
      "source": "스페셜경제",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZTUJDZ1dRWkJjWTVuMWFZcEQ4RDVCV3VEOXYzNmtxMWlyNDd6Y2hRQUxMZUNLWXI2bHdYS3YtakloaUlRb1F5bVZxRFJBX3lmajBnSk8xMUFTNkVOR2ZGSGFoSE1ITE1aQU1ySw?oc=5",
@@ -771,13 +784,6 @@
      "source": "퍼블릭타임스",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZZXBuQUhhMm5BZ3cxcnpqSHlCWi1jc0VIWkR0Y0kyTXdUbWFWa2kwRi05WFJTUkpvNnFyZF94OUxPMkRqby10MlJqSFY4Ry1vV2FHOHRIQVZzWlgtdGRadHNkQkJZNm1DT2fSAW5BVV95cUxQd2ZjMlZhaE5mVWhrNUJzWk41b0p4ZzZNUjVZZjhUa2ptUWxhQkNOelRMbmc1UmZQTUNpNVNUS0RyYnVkVmgwWkF5dng4OVczQ01xZUltMExfOHhJQjR0US1rejRTQmVLUDdKYnI1QQ?oc=5",
      "published": "2026-12-30 07:23",
-     "tags": []
-    },
-    {
-     "title": "[뉴욕유가] 중동 유조선 인근 폭발에도 한산한 거래…WTI 1.2%↓",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xWVgzTjM0djVtcnFpc2NmOHlnVTNMSldyZ05OTU5DQ3BwbVNsWGJhU0RRcUFiX1BzaTVNcFBLM3BNLXUySjJHTXM3aDZLVEZnaW1yQzNxNGVBSUFpdEduSXpfM2IyQWxwTjZLQ004WG8?oc=5",
-     "published": "2026-12-30 07:13",
      "tags": []
     }
    ]
